@@ -2,3 +2,4 @@
 
 - 참고 자료
 1. https://docs.expo.dev/versions/latest/config/app/#infoplist
+2. https://github.com/expo/expo/blob/master/exponent-view-template/ios/exponent-view-template/Supporting/Info.plist#L28-L45
