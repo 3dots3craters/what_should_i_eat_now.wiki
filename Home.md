@@ -1,5 +1,3 @@
-Welcome to the 42OpenProject wiki!
-
 ### Version 정리
 
 Major Version . Minor Version . Build or Maintenance Version
