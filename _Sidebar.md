@@ -1,4 +1,5 @@
 ## [Home](https://github.com/3dots3craters/42OpenProject/wiki)
+### [프로젝트 개요 및 필요성](https://github.com/3dots3craters/what_should_i_eat_today/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94-%EB%B0%8F-%ED%95%84%EC%9A%94%EC%84%B1)
 
 ## [회의록](https://github.com/3dots3craters/42OpenProject/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
